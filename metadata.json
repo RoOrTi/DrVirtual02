@@ -1,0 +1,9 @@
+{
+  "name": "DocConnect AI",
+  "description": "A high-end telemedicine platform with AI-powered health analysis, image-based diagnostics, and real-time voice consultations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
